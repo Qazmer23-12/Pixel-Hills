@@ -1,0 +1,52 @@
+{
+  "entries": [
+    { "key": "menu.title", "uk": "2D ПЛАТФОРМЕР", "en": "2D PLATFORMER", "pl": "PLATFORMÓWKA 2D" },
+    { "key": "menu.play", "uk": "ГРАТИ", "en": "PLAY", "pl": "GRAJ" },
+    { "key": "menu.settings", "uk": "НАЛАШТУВАННЯ", "en": "SETTINGS", "pl": "USTAWIENIA" },
+    { "key": "menu.quit", "uk": "ВИХІД", "en": "QUIT", "pl": "WYJŚCIE" },
+    { "key": "menu.back", "uk": "НАЗАД", "en": "BACK", "pl": "WRÓĆ" },
+
+    { "key": "slots.title", "uk": "ВИБІР СЛОТА", "en": "SELECT SLOT", "pl": "WYBIERZ SLOT" },
+    { "key": "slots.slot", "uk": "СЛОТ {0}", "en": "SLOT {0}", "pl": "SLOT {0}" },
+    { "key": "slots.empty", "uk": "ПОРОЖНЬО", "en": "EMPTY", "pl": "PUSTY" },
+    { "key": "slots.newGame", "uk": "НОВА ГРА", "en": "NEW GAME", "pl": "NOWA GRA" },
+    { "key": "slots.continue", "uk": "ПРОДОВЖИТИ", "en": "CONTINUE", "pl": "KONTYNUUJ" },
+    { "key": "slots.overwrite", "uk": "ПЕРЕЗАПИСАТИ", "en": "OVERWRITE", "pl": "NADPISZ" },
+    { "key": "slots.delete", "uk": "ВИДАЛИТИ", "en": "DELETE", "pl": "USUŃ" },
+    { "key": "slots.confirm", "uk": "ПІДТВЕРДИТИ?", "en": "CONFIRM?", "pl": "POTWIERDZIĆ?" },
+    { "key": "slots.levels", "uk": "Рівні: {0} / {1}", "en": "Levels: {0} / {1}", "pl": "Poziomy: {0} / {1}" },
+    { "key": "slots.stars", "uk": "Зірки: {0} / {1}", "en": "Stars: {0} / {1}", "pl": "Gwiazdki: {0} / {1}" },
+    { "key": "slots.playTime", "uk": "Час гри: {0}", "en": "Play time: {0}", "pl": "Czas gry: {0}" },
+    { "key": "slots.saved", "uk": "Збережено: {0}", "en": "Saved: {0}", "pl": "Zapisano: {0}" },
+
+    { "key": "settings.title", "uk": "НАЛАШТУВАННЯ", "en": "SETTINGS", "pl": "USTAWIENIA" },
+    { "key": "settings.music", "uk": "МУЗИКА", "en": "MUSIC", "pl": "MUZYKA" },
+    { "key": "settings.sound", "uk": "ЗВУКИ", "en": "SOUND", "pl": "DŹWIĘKI" },
+    { "key": "settings.mute", "uk": "ВИМКНУТИ", "en": "MUTE", "pl": "WYCISZ" },
+    { "key": "settings.resolution", "uk": "РОЗДІЛЬНІСТЬ", "en": "RESOLUTION", "pl": "ROZDZIELCZOŚĆ" },
+    { "key": "settings.fullscreen", "uk": "ПОВНИЙ ЕКРАН", "en": "FULLSCREEN", "pl": "PEŁNY EKRAN" },
+    { "key": "settings.on", "uk": "УВІМК.", "en": "ON", "pl": "WŁ." },
+    { "key": "settings.language", "uk": "МОВА", "en": "LANGUAGE", "pl": "JĘZYK" },
+
+    { "key": "pause.title", "uk": "ПАУЗА", "en": "PAUSE", "pl": "PAUZA" },
+    { "key": "pause.resume", "uk": "ПРОДОВЖИТИ", "en": "RESUME", "pl": "WZNÓW" },
+    { "key": "pause.restart", "uk": "ПЕРЕЗАПУСТИТИ", "en": "RESTART", "pl": "RESTART" },
+    { "key": "pause.save", "uk": "ЗБЕРЕГТИ", "en": "SAVE", "pl": "ZAPISZ" },
+    { "key": "pause.mainMenu", "uk": "ГОЛОВНЕ МЕНЮ", "en": "MAIN MENU", "pl": "MENU GŁÓWNE" },
+
+    { "key": "gameOver.title", "uk": "КІНЕЦЬ ГРИ", "en": "GAME OVER", "pl": "KONIEC GRY" },
+
+    { "key": "endGame.title", "uk": "ВІТАЄМО!", "en": "CONGRATULATIONS!", "pl": "GRATULACJE!" },
+    { "key": "endGame.message", "uk": "Ти пройшов усі рівні! Дякуємо за гру!", "en": "You completed every level! Thanks for playing!", "pl": "Ukończyłeś wszystkie poziomy! Dziękujemy za grę!" },
+    { "key": "endGame.mainMenu", "uk": "ГОЛОВНЕ МЕНЮ", "en": "MAIN MENU", "pl": "MENU GŁÓWNE" },
+
+    { "key": "levelComplete.title", "uk": "РІВЕНЬ ПРОЙДЕНО", "en": "LEVEL COMPLETE", "pl": "POZIOM UKOŃCZONY" },
+    { "key": "levelComplete.next", "uk": "НАСТУПНИЙ РІВЕНЬ", "en": "NEXT LEVEL", "pl": "NASTĘPNY POZIOM" },
+
+    { "key": "hint.move", "uk": "A / D", "en": "A / D", "pl": "A / D" },
+    { "key": "hint.jump", "uk": "ПРОБІЛ", "en": "SPACE", "pl": "SPACJA" },
+    { "key": "hint.doubleJump", "uk": "ПРОБІЛ x2", "en": "SPACE x2", "pl": "SPACJA x2" },
+    { "key": "hint.run", "uk": "SHIFT", "en": "SHIFT", "pl": "SHIFT" },
+    { "key": "hint.climb", "uk": "W / S", "en": "W / S", "pl": "W / S" }
+  ]
+}
